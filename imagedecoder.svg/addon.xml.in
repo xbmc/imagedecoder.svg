@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon
   id="imagedecoder.svg"
-  version="22.0.3"
+  version="23.0.0"
   name="SVG image decoder"
   provider-name="cinemaONE">
   <requires>@ADDON_DEPENDS@</requires>
@@ -32,7 +32,10 @@
     <description lang="en_GB">Scalable Vector Graphics (SVG) is a vector image format, rendered
 sharp at any requested resolution instead of a single fixed pixel size.[CR][CR]Rendering is
 provided by lunasvg (https://github.com/sammycage/lunasvg), MIT licensed.</description>
-    <news>v1.1.0 (2026-08-29)
+    <news>23.0.0
+- Initial Kodi v23 Q release
+
+v1.1.0 (2026-08-29)
 - Requires ImageDecoder API 3.1.0: Decode() now receives the output buffer size.
 - Refuses to decode when the buffer cannot hold the rows it would write.
 
